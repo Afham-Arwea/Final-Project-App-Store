@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>STORE</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+<div class="nav-left">
+<h1 class="logo">STORE</h1>
+</div>
+
+<div class="nav-center">
+
+<input
+type="text"
+id="search"
+placeholder="Search product..."
+onkeyup="searchProducts()"
+/>
+
+</div>
+
+<div class="nav-right">
+
+<a href="cart.html" class="cart-icon">
+🛒
+<span id="cart-count">0</span>
+</a>
+
+</div>
+
+</header>
+
+<!-- CATEGORY MENU -->
+
+<section class="category-section">
+
+<div id="categories" class="categories"></div>
+
+</section>
+
+<!-- PRODUCT GRID -->
+
+<main class="main">
+
+<div id="products" class="products"></div>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<p>© 2026 STORE</p>
+
+</footer>
+
+<!-- JS -->
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

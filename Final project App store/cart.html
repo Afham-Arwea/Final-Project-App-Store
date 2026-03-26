@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart | STORE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header class="header">
+
+<div class="nav-left">
+<a href="index.html" class="back-btn">← Back</a>
+</div>
+
+<div class="nav-center">
+<h2 class="cart-title">Cart</h2>
+</div>
+
+<div class="nav-right">
+<a href="cart.html" class="cart-icon">
+🛒
+<span id="cart-count">0</span>
+</a>
+</div>
+
+</header>
+
+<!-- Cart Content -->
+
+<main class="cart-container">
+
+<!-- Product list -->
+
+<div id="cart" class="products"></div>
+
+<!-- Checkout section -->
+
+<div class="checkout">
+
+<h2>Total: ฿<span id="total">0</span></h2>
+
+<button class="pay" onclick="showQR()">Pay</button>
+
+</div>
+
+<!-- QR Payment -->
+
+<div id="payment" class="payment-box" style="display:none;">
+
+<h3>Scan QR Code to Pay</h3>
+
+<img
+src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=STORE-PAYMENT-DEMO"
+alt="QR Code"
+/>
+
+<p>Please scan with your banking app</p>
+
+</div>
+
+</main>
+
+<!-- Footer -->
+
+<footer class="footer">
+<p>© 2026 STORE</p>
+</footer>
+
+<script src="data.js"></script>
+
+<script src="script.js"></script>
+
+<script>
+
+function showQR(){
+
+const payment = document.getElementById("payment")
+
+payment.style.display = "block"
+
+window.scrollTo({
+top: document.body.scrollHeight,
+behavior: "smooth"
+})
+
+}
+
+</script>
+
+</body>
+</html>

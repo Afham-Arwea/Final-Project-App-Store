@@ -1,0 +1,310 @@
+/* =========================
+RESET
+========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f5f5f5;
+color:#333;
+}
+
+/* =========================
+HEADER
+========================= */
+
+.header{
+background:#ff5722;
+padding:15px 25px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:10px;
+}
+
+.logo{
+color:white;
+font-size:22px;
+font-weight:bold;
+}
+
+/* =========================
+NAVIGATION
+========================= */
+
+.nav-left{
+display:flex;
+align-items:center;
+}
+
+.nav-center{
+flex:1;
+text-align:center;
+}
+
+.nav-right{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+/* =========================
+BACK BUTTON
+========================= */
+
+.back-btn{
+color:white;
+text-decoration:none;
+font-weight:bold;
+font-size:16px;
+}
+
+/* =========================
+SEARCH BAR
+========================= */
+
+#search{
+width:50%;
+max-width:450px;
+padding:10px;
+border:none;
+border-radius:6px;
+font-size:14px;
+outline:none;
+}
+
+/* =========================
+CART ICON
+========================= */
+
+.cart-icon{
+position:relative;
+color:white;
+font-size:22px;
+text-decoration:none;
+}
+
+#cart-count{
+position:absolute;
+top:-8px;
+right:-10px;
+background:white;
+color:#ff5722;
+font-size:12px;
+font-weight:bold;
+padding:2px 6px;
+border-radius:50%;
+}
+
+/* =========================
+CATEGORY MENU
+========================= */
+
+.categories{
+display:flex;
+gap:10px;
+padding:10px 15px;
+background:white;
+overflow-x:auto;
+border-bottom:1px solid #eee;
+}
+
+.category{
+background:#eeeeee;
+padding:8px 15px;
+border-radius:20px;
+cursor:pointer;
+font-size:14px;
+white-space:nowrap;
+transition:0.2s;
+}
+
+.category:hover{
+background:#ff5722;
+color:white;
+}
+
+/* =========================
+PRODUCT GRID
+========================= */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+gap:20px;
+padding:20px;
+}
+
+/* =========================
+PRODUCT CARD
+========================= */
+
+.card{
+background:white;
+padding:12px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 2px 10px rgba(0,0,0,0.08);
+transition:0.2s;
+}
+
+.card:hover{
+transform:translateY(-4px);
+}
+
+.card img{
+width:100%;
+height:170px;
+object-fit:cover;
+border-radius:8px;
+}
+
+.card h3{
+margin:10px 0;
+font-size:16px;
+}
+
+.price{
+color:#ff5722;
+font-weight:bold;
+margin-bottom:5px;
+}
+
+/* =========================
+QTY BUTTON
+========================= */
+
+.qty{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:10px;
+margin-top:10px;
+}
+
+.qty button{
+width:32px;
+height:32px;
+border:none;
+background:#ff5722;
+color:white;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+}
+
+.qty button:hover
+
+.qty span{
+min-width:20px;
+text-align:center;
+font-weight:bold;
+}
+
+/* =========================
+PRODUCT PAGE
+========================= */
+
+.product-container{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.product-page{
+max-width:600px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 3px 15px rgba(0,0,0,0.08);
+}
+
+.product-img{
+width:100%;
+max-height:350px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.add-cart{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:#ff5722;
+color:white;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.add-cart:hover
+
+/* =========================
+CART PAGE
+========================= */
+
+.cart-container{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+.checkout{
+margin-top:20px;
+padding:20px;
+background:white;
+border-radius:10px;
+text-align:center;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.pay{
+padding:12px 25px;
+background:#ff5722;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.pay:hover
+
+/* =========================
+QR PAYMENT BOX
+========================= */
+
+.payment-box{
+text-align:center;
+background:white;
+padding:30px;
+border-radius:12px;
+margin-top:20px;
+box-shadow:0 3px 15px rgba(0,0,0,0.1);
+}
+
+.payment-box img{
+margin-top:10px;
+}
+
+/* =========================
+FOOTER
+========================= */
+
+.footer{
+text-align:center;
+padding:20px;
+background:white;
+margin-top:30px;
+font-size:13px;
+color:#777;
+border-top:1px solid #eee;
+}
